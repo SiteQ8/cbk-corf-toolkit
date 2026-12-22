@@ -41,7 +41,7 @@ The names of the levels are the framework's. The weights and the cut points are 
 
 ## What the page says about the framework
 
-The central bank issued it in December 2025 in place of its Cybersecurity Framework of 2020. The figures are those in the framework's own summary:
+The central bank issued it in December 2025 as the successor of its Cybersecurity Framework of 2020. The figures are those the framework states for each baseline, and the last row is their sum:
 
 | Baseline | Domains | Sub domains | Control areas | Controls |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ It is for learning. It is not affiliated with or endorsed by the Central Bank of
 
 CBK CORF Toolkit is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the framework changes, the thirty questions are checked first and their new wording goes into the review questions of the chapters. It adds:
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). The thirty questions are rewritten with every change in the framework, and the new wording goes into the review questions of the book. It adds:
 
 - Ten questions about suppliers, from due diligence to the exit strategy (chapter 5, Principles of Security Engineering and Risk)
 - Thirty questions to open the talk with a board on how prepared the bank is (chapter 17, Financial Services Security)
@@ -89,7 +89,7 @@ The [About page](https://siteq8.github.io/cbk-corf-toolkit/about/) shows where e
 
 تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-حين يتغير الإطار تراجع الأسئلة الثلاثون أولا، ثم تنقل صياغتها الجديدة إلى أسئلة المراجعة في الكتاب.
+تعاد كتابة الأسئلة الثلاثين مع كل تغيير في الإطار، وتنقل الصياغة الجديدة إلى أسئلة المراجعة في الكتاب.
 
 - عشرة أسئلة عن الموردين، من العناية الواجبة إلى استراتيجية الخروج (الفصل 3، إدارة المخاطر)
 - ثلاثون سؤالا يبدأ بها الحديث مع مجلس الإدارة عن جاهزية البنك (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
