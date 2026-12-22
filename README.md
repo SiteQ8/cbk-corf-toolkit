@@ -37,13 +37,13 @@ Each question weighs between 7 and 10. The score is the weight of what you ticke
 | 40% to 59% | 2 Ad hoc |
 | Under 40% | 1 Initial |
 
-The names of the levels are the framework's. The weights and the cut points are the toolkit's own, so the result is a hint and not a rating. In the framework a sub domain reaches Baseline only when all its applicable controls are met.
+The names of the levels are the framework's. The weights and the cut points are the toolkit's own, so the result is a hint and not a rating. In the framework a subdomain reaches Baseline only when all its applicable controls are met.
 
 ## What the page says about the framework
 
 The central bank issued it in December 2025 as the successor of its Cybersecurity Framework of 2020. The figures are those the framework states for each baseline, and the last row is their sum:
 
-| Baseline | Domains | Sub domains | Control areas | Controls |
+| Baseline | Domains | Subdomains | Control areas | Controls |
 | --- | --- | --- | --- | --- |
 | Cyber resilience | 6 | 33 | 87 | 519 |
 | Operational resilience | 8 | 17 | 35 | 146 |
@@ -53,7 +53,7 @@ The central bank issued it in December 2025 as the successor of its Cybersecurit
 ## Beside the other tools
 
 - [Sadu](https://sadu.3li.info/) is the full register of the framework, control by control, in Arabic and English, and the one that is kept up to date.
-- [CORF Workbook](https://siteq8.github.io/CORF/) is for the full self assessment, in English, with the text of each control.
+- [CORF Workbook](https://siteq8.github.io/CORF/) is for the full self-assessment, in English, with the text of each control.
 - This toolkit holds no controls. It asks thirty questions and points to the other two.
 
 ## Limits
