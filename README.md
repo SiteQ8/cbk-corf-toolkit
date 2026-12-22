@@ -1,239 +1,107 @@
-# CBK CORF Assessment Toolkit
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="CBK CORF Toolkit">
+  </picture>
+</p>
+<!-- /logo -->
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Language: HTML/CSS/JS](https://img.shields.io/badge/Language-HTML%2FCSS%2FJS-orange.svg)](https://developer.mozilla.org/en-US/docs/Web)
-[![Status: Active](https://img.shields.io/badge/Status-Active-success.svg)](https://github.com/siteq8)
+# CBK CORF Toolkit
 
-> **Educational Web-Based Tool for Central Bank of Kuwait Cyber and Operational Resilience Framework (CORF) Compliance Assessment**
+Thirty questions on the Cyber and Operational Resilience Framework of the Central Bank of Kuwait (CORF), ten for each of its three baselines, in Arabic and English. You tick what your entity has in place and the page gives a rough level out of five, with what to do next. It is meant for a first talk with a board or a new team, before the full assessment.
 
-## Overview
+Open it at **https://siteq8.github.io/cbk-corf-toolkit/**
 
-The **CBK CORF Assessment Toolkit** is a comprehensive, bilingual (English/Arabic) web application designed to help financial institutions in Kuwait understand, assess, and prepare for compliance with the Central Bank of Kuwait's **Cyber and Operational Resilience Framework (CORF)** issued in December 2025.
+![The questions of the cyber baseline, with the reading beside them](docs/about/shot-en.webp)
 
-This tool provides:
-- **Framework Overview**: Complete breakdown of CORF structure and requirements
-- **Baseline Explorer**: Detailed information on all three baselines (Cyber, Operational, TPRM)
-- **Self-Assessment**: Quick maturity evaluation across all baseline domains
-- **Resources Hub**: Links to official documentation and guidance materials
+## Use it
 
-## Features
+Visit the site, or download `docs/index.html` and open it in a browser. There is nothing to install.
 
-### Three Comprehensive Baselines
+1. Choose a baseline: cyber resilience, operational resilience or third party risk.
+2. Tick every question you can answer with yes.
+3. Read the level and the three steps beside it.
 
-1. **Cyber Resilience Baseline** - 519 controls across 6 domains
-2. **Operational Resilience Baseline** - 146 controls across 8 domains  
-3. **Third-Party Risk Management Baseline** - 211 controls across 13 domains
+Answers are not saved and not sent. They are gone when the page closes.
 
-### Bilingual Support
+## How the level is worked out
 
-- **English** and **Arabic** interface
-- Seamless language switching
-- RTL support for Arabic content
-- Localized content for Kuwait's financial sector
+Each question weighs between 7 and 10. The score is the weight of what you ticked over the whole weight of the ten questions.
 
-### Interactive Self-Assessment
+| Score | Level |
+| --- | --- |
+| 90% and above | 5 Innovative |
+| 75% to 89% | 4 Advanced |
+| 60% to 74% | 3 Baseline |
+| 40% to 59% | 2 Ad hoc |
+| Under 40% | 1 Initial |
 
-- Risk-based questionnaires for each baseline
-- Automated maturity scoring (Levels 1-5)
-- Personalized recommendations
-- Instant results with actionable insights
+The names of the levels are the framework's. The weights and the cut points are the toolkit's own, so the result is a hint and not a rating. In the framework a sub domain reaches Baseline only when all its applicable controls are met.
 
-### Modern Responsive Design
+## What the page says about the framework
 
-- Mobile-first responsive layout
-- Professional gradient design system
-- Smooth animations and transitions
-- Accessible and user-friendly interface
+The central bank issued it in December 2025 in place of its Cybersecurity Framework of 2020. The figures are those in the framework's own summary:
 
-## Technology Stack
+| Baseline | Domains | Sub domains | Control areas | Controls |
+| --- | --- | --- | --- | --- |
+| Cyber resilience | 6 | 33 | 87 | 519 |
+| Operational resilience | 8 | 17 | 35 | 146 |
+| Third party risk management | 13 | 43 | 78 | 211 |
+| **Total** | **27** | **93** | **200** | **876** |
 
-- **Frontend**: Pure HTML5, CSS3, JavaScript (Vanilla)
-- **Design**: Custom CSS with CSS Variables
-- **Architecture**: Single-page application (SPA)
-- **Compatibility**: All modern browsers (Chrome, Firefox, Safari, Edge)
+## Beside the other tools
 
-## Installation
+- [Sadu](https://sadu.3li.info/) is the full register of the framework, control by control, in Arabic and English, and the one that is kept up to date.
+- [CORF Workbook](https://siteq8.github.io/CORF/) is for the full self assessment, in English, with the text of each control.
+- This toolkit holds no controls. It asks thirty questions and points to the other two.
 
-### Option 1: Direct Usage (Recommended)
+## Limits
 
-1. Download `index.html`
-2. Open in any modern web browser
-3. No server or dependencies required
+It is for learning. It is not affiliated with or endorsed by the Central Bank of Kuwait, it is not legal or regulatory advice, and it does not replace an assessor the bank has approved. The [official document](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf) is the reference.
 
-### Option 2: Local Web Server
+<!-- about -->
+## The author and the book
 
-```bash
-# Clone the repository
-git clone https://github.com/siteq8/cbk-corf-toolkit.git
+<a href="https://cyberingulf.3li.info/"><img src="docs/about/books-en.webp" width="360" align="right" alt="The two books standing side by side, the English textbook in front and the Arabic reference behind it"></a>
 
-# Navigate to directory
-cd cbk-corf-toolkit
+CBK CORF Toolkit is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait who leads security architecture at one of the largest financial institutions in the country and chairs cybersecurity risk committees in the financial sector in Kuwait and the Arabian Gulf.
 
-# Option A: Python 3
-python -m http.server 8000
+Its information is used to update his textbook, [Cybersecurity in the Gulf](https://cyberingulf.3li.info/). When the framework changes, the thirty questions are checked first and their new wording goes into the review questions of the chapters. It adds:
 
-# Option B: Node.js (if you have http-server installed)
-npx http-server
+- Ten questions about suppliers, from due diligence to the exit strategy (chapter 5, Principles of Security Engineering and Risk)
+- Thirty questions to open the talk with a board on how prepared the bank is (chapter 17, Financial Services Security)
+- A short exercise on continuity plans and on recovery time and recovery point objectives (chapter 23, Cyber Resilience and National Strategy)
 
-# Option C: PHP
-php -S localhost:8000
-```
+The [About page](https://siteq8.github.io/cbk-corf-toolkit/about/) shows where each of these lands in the book.
 
-Then open `http://localhost:8000` in your browser.
+<br clear="both">
 
-## Usage Guide
+<div dir="rtl">
 
-### 1. Framework Overview
-- Navigate to the **Overview** tab
-- Review total controls, domains, and baselines
-- Understand key framework features and requirements
+## عن الأداة والكتاب
 
-### 2. Explore Baselines
-- Click the **Baselines** tab
-- Select a baseline card to view detailed domain breakdown
-- Review control counts and structure
+<a href="https://gulfcyber.3li.info/"><img src="docs/about/books-ar.webp" width="360" align="left" alt="الكتابان واقفان جنبا إلى جنب، المرجع العربي في الأمام والكتاب الإنجليزي خلفه"></a>
 
-### 3. Conduct Self-Assessment
-- Go to **Self-Assessment** tab
-- Select your institution type (Bank, Finance Company, etc.)
-- Choose baseline to assess
-- Answer the compliance questions
-- Click **Calculate Maturity Score** for results
+ثلاثون سؤالا بالعربية والإنجليزية تعطي البنك أو الشركة المالية فكرة أولى عن موقعها من إطار المرونة السيبرانية والتشغيلية، قبل أن يبدأ التقييم الكامل.
 
-### 4. View Results
-- Review your maturity level (1-5)
-- Read personalized recommendations
-- Plan next steps for compliance improvement
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات يقود هندسة الأمن في إحدى كبرى المؤسسات المالية في الكويت، ويرأس لجانا لمخاطر الأمن السيبراني في القطاع المالي في الكويت والخليج العربي.
 
-### 5. Access Resources
-- Visit **Resources** tab
-- Access official CBK CORF documentation
-- Explore related regulatory guidance
+تستخدم معلومات الأداة في تحديث كتابه [«المرجع الخليجي الشامل في الأمن السيبراني»](https://gulfcyber.3li.info/).
 
-## Target Audience
+حين يتغير الإطار تراجع الأسئلة الثلاثون أولا، ثم تنقل صياغتها الجديدة إلى أسئلة المراجعة في الكتاب.
 
-This tool is designed for:
-- **Banks** (Local and Foreign branches)
-- **Finance Companies**
-- **Exchange Companies**
-- **Payment Service Providers**
-- **Cybersecurity Teams**
-- **Risk Management Professionals**
-- **Compliance Officers**
-- **Board Members and Senior Management**
+- عشرة أسئلة عن الموردين، من العناية الواجبة إلى استراتيجية الخروج (الفصل 3، إدارة المخاطر)
+- ثلاثون سؤالا يبدأ بها الحديث مع مجلس الإدارة عن جاهزية البنك (الفصل 4، الحوكمة والسياسات والأطر والامتثال)
+- تمرين قصير على خطط الاستمرارية، وعلى هدف زمن التعافي وهدف نقطة التعافي (الفصل 16، استمرارية الأعمال والتعافي من الكوارث)
 
-## Important Disclaimer
+في [صفحة عن الأداة](https://siteq8.github.io/cbk-corf-toolkit/about/ar/) موضع كل إضافة من فصول الكتاب.
 
-**This is an educational tool for informational purposes only.** 
+<br clear="both">
 
-- ✅ Use for internal awareness and preliminary assessment
-- ✅ Educational resource for security teams
-- ❌ Not a substitute for official CBK compliance assessment
-- ❌ Not legal, regulatory, or professional advice
-- ❌ Not affiliated with or endorsed by Central Bank of Kuwait
-
-**For official compliance:** Engage CBK-approved third-party assessors and consult official CBK guidance.
-
-## CORF Framework Summary
-
-### Framework Scope
-- **Total Controls**: 876
-- **Total Domains**: 27
-- **Baselines**: 3
-- **Maturity Levels**: 5 (Initial → Ad-hoc → Baseline → Advanced → Innovative)
-
-### Key Requirements
-- Board-level accountability for cyber and operational resilience
-- Risk-based supervisory tiering
-- Continuous monitoring and improvement
-- Third-party risk management
-- Incident response and crisis management
-- Regular testing and validation
-
-## Official Resources
-
-- [CBK CORF Official Document](https://www.cbk.gov.kw/en/images/corf-170113_v10_tcm10-170113.pdf)
-- [Central Bank of Kuwait](https://www.cbk.gov.kw/)
-- [NCSC Kuwait](https://www.citra.gov.kw/en/Pages/NCSC.aspx)
-
-## Contributing
-
-Contributions are welcome! This is an open educational project.
-
-### How to Contribute
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/improvement`)
-5. Open a Pull Request
-
-### Contribution Ideas
-- Additional assessment questions
-- Enhanced visualization features
-- Gap analysis templates
-- Implementation guides
-- Translation improvements
-- Accessibility enhancements
+</div>
+<!-- /about -->
 
 ## License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
-## Author
-
-**SiteQ8** - Cybersecurity Professional from Kuwait
-
-- GitHub: [@siteq8](https://github.com/siteq8)
-- LinkedIn: [SiteQ8 Profile](https://www.linkedin.com/in/alenizi/)
-- Focus: Cybersecurity Leadership, Compliance Frameworks, Security Education
-
-## Acknowledgments
-
-- Central Bank of Kuwait for publishing CORF framework
-- Kuwait's financial sector cybersecurity community
-- SANS Institute for security leadership training
-- Open source community for inspiration
-
-## Project Statistics
-
-- **Lines of Code**: ~1,500+
-- **Languages**: HTML, CSS, JavaScript
-- **Localization**: English, Arabic
-- **Assessment Questions**: 30 (10 per baseline)
-- **Controls Covered**: 876 CORF controls
-
-## Roadmap
-
-### Version 1.0 (Current)
-- ✅ Complete framework overview
-- ✅ Three baseline explorers
-- ✅ Self-assessment questionnaires
-- ✅ Bilingual support (EN/AR)
-- ✅ Responsive design
-
-### Version 1.1 (Planned)
-- Detailed gap analysis templates
-- Export results to PDF
-- Progress tracking over time
-- Implementation guides
-- Control mapping tools
-
-### Version 2.0 (Future)
-- AI-powered recommendations
-- Mobile app version
-- Secure cloud-based assessments
-- Multi-user collaboration
-- Advanced analytics dashboard
-
-## Support & Contact
-
-For questions, feedback, or collaboration:
-- Open an issue on GitHub
-- Contact via LinkedIn
-- Email: site@hotmail.com
-
----
-
-**Disclaimer**: This is an independent educational tool created to support the financial sector in Kuwait. It is not affiliated with, endorsed by, or represents the official position of the Central Bank of Kuwait (CBK). For authoritative guidance, always consult CBK directly and engage approved third-party assessors.
-
-**Last Updated**: March 2026 | **Framework Version**: CBK CORF December 2025
+MIT. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).

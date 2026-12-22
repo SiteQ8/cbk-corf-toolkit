@@ -1,19 +1,9 @@
----
+# Notice
 
-EDUCATIONAL TOOL DISCLAIMER
+This software is for education and information. It helps security teams understand the Cyber and Operational Resilience Framework of the Central Bank of Kuwait and form a first idea of how prepared they are.
 
-This software is provided for educational and informational purposes only. 
-It is designed to help information security teams understand and assess their 
-compliance readiness with the Central Bank of Kuwait (CBK) Cyber and Operational 
-Resilience Framework (CORF).
+It is not legal, regulatory or professional advice. For an official assessment an entity needs qualified professionals and an assessor approved by the central bank.
 
-This tool does not constitute legal, regulatory, or professional advice. 
-Organizations must engage qualified professionals and CBK-approved third-party 
-assessors for official compliance assessments.
+The author accepts no liability for decisions made on the strength of this tool. Each user is responsible for complying with the laws, regulations and requirements that apply to them.
 
-The creators and contributors assume no liability for decisions made based on 
-the information provided by this tool. Users are solely responsible for ensuring 
-their compliance with applicable laws, regulations, and CBK requirements.
-
-This is an independent educational tool and is not affiliated with or endorsed 
-by the Central Bank of Kuwait (CBK).
+It is an independent tool, not affiliated with or endorsed by the Central Bank of Kuwait.
